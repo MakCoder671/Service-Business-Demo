@@ -5,6 +5,9 @@ Every visible section uses directional placeholder wording so the template can
 be adapted for cleaners, landscapers, contractors, photographers, and similar
 service businesses.
 
+# Preview the website
+https://makcoder671.github.io/Service-Business-Demo/
+
 ## File guide
 
 - `index.html` contains the words and page sections.
@@ -59,12 +62,6 @@ labels such as `<!-- Services -->` make each section easy to find.
 
 The CSS and JavaScript are separated because browsers can connect those files
 directly and reliably.
-
-## Previewing the website
-
-Open `index.html` in a browser. A local development server such as the VS Code
-Live Server extension also works. There is nothing to install and no build
-command is required.
 
 ## Connecting the contact form
 
