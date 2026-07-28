@@ -1,0 +1,327 @@
+/* Floating customize button, side drawer, and palette cards. */
+.color-preview-button {
+  align-items: center;
+  background: var(--brand-dark);
+  border: 2px solid var(--white);
+  border-radius: 999px;
+  bottom: 24px;
+  box-shadow: var(--shadow);
+  color: var(--white);
+  cursor: pointer;
+  display: flex;
+  font-weight: 900;
+  gap: 9px;
+  padding: 13px 18px;
+  position: fixed;
+  right: 24px;
+  z-index: 42;
+}
+
+.color-preview-button span {
+  color: var(--accent);
+  font-size: 1.35rem;
+  line-height: 0;
+}
+
+.color-preview-button:hover {
+  transform: translateY(-2px);
+}
+
+.drawer-overlay {
+  background: rgba(15, 20, 18, .42);
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: fixed;
+  transition: opacity 180ms ease;
+  z-index: 43;
+}
+
+.drawer-overlay.drawer-is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.color-drawer {
+  background: var(--cream);
+  box-shadow: -20px 0 60px rgba(0,0,0,.18);
+  height: 100vh;
+  max-width: 430px;
+  overflow-y: auto;
+  padding: 32px;
+  position: fixed;
+  right: 0;
+  top: 0;
+  transform: translateX(105%);
+  transition: transform 220ms ease;
+  width: 100%;
+  z-index: 44;
+}
+
+.color-drawer.drawer-is-open {
+  transform: translateX(0);
+}
+
+.drawer-header {
+  align-items: flex-start;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.drawer-header .eyebrow {
+  margin-bottom: 10px;
+}
+
+.drawer-header h2 {
+  font-size: 2rem;
+  margin-bottom: 0;
+}
+
+.drawer-close {
+  align-items: center;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  cursor: pointer;
+  display: flex;
+  flex: 0 0 42px;
+  font-size: 1.7rem;
+  height: 42px;
+  justify-content: center;
+  line-height: 1;
+}
+
+.drawer-intro {
+  color: var(--ink-soft);
+  margin: 20px 0 24px;
+}
+
+.drawer-tabs {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--button-radius);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 22px;
+  padding: 4px;
+}
+
+.drawer-tab {
+  background: transparent;
+  border: 0;
+  border-radius: var(--button-radius);
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-weight: 900;
+  padding: 10px;
+}
+
+.drawer-tab.active {
+  background: var(--brand-dark);
+  color: var(--white);
+}
+
+.panel-intro {
+  color: var(--ink-soft);
+  font-size: .84rem;
+  margin-bottom: 16px;
+}
+
+.design-controls {
+  display: grid;
+  gap: 13px;
+}
+
+.design-control {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-small);
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+}
+
+.design-control > span {
+  display: flex;
+  flex-direction: column;
+}
+
+.design-control small {
+  color: var(--ink-soft);
+  font-size: .72rem;
+}
+
+.design-control select {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-small);
+  color: var(--ink);
+  cursor: pointer;
+  padding: 10px 12px;
+  width: 100%;
+}
+
+.style-status {
+  color: var(--ink-soft);
+  font-size: .76rem;
+  margin: 18px 0 0;
+}
+
+.palette-options {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.palette-button {
+  background: var(--white);
+  border: 2px solid transparent;
+  border-radius: 14px;
+  color: var(--ink);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 12px;
+  text-align: left;
+}
+
+.palette-button:hover {
+  border-color: var(--line);
+}
+
+.palette-button.selected {
+  border-color: var(--accent-dark);
+  box-shadow: 0 0 0 2px var(--cream), 0 0 0 4px var(--accent-dark);
+}
+
+.palette-button > span:nth-child(2) {
+  font-size: .84rem;
+  font-weight: 900;
+  margin-top: 8px;
+}
+
+.palette-button small {
+  color: var(--ink-soft);
+  font-size: .68rem;
+}
+
+.palette-swatches {
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(3, 1fr);
+  height: 28px;
+  width: 100%;
+}
+
+.palette-swatches i {
+  border-radius: 5px;
+}
+
+.coastal-swatches i:nth-child(1) {
+  background: #183b66;
+}
+
+.coastal-swatches i:nth-child(2) {
+  background: #e5a93d;
+}
+
+.coastal-swatches i:nth-child(3) {
+  background: #dce8f5;
+}
+
+.earthy-swatches i:nth-child(1) {
+  background: #3f5544;
+}
+
+.earthy-swatches i:nth-child(2) {
+  background: #d28255;
+}
+
+.earthy-swatches i:nth-child(3) {
+  background: #dce4d5;
+}
+
+.energetic-swatches i:nth-child(1) {
+  background: #611d24;
+}
+
+.energetic-swatches i:nth-child(2) {
+  background: #ee463f;
+}
+
+.energetic-swatches i:nth-child(3) {
+  background: #f4d8d9;
+}
+
+.elegant-swatches i:nth-child(1) {
+  background: #202020;
+}
+
+.elegant-swatches i:nth-child(2) {
+  background: #d8ad4a;
+}
+
+.elegant-swatches i:nth-child(3) {
+  background: #e5dfcf;
+}
+
+.calm-swatches i:nth-child(1) {
+  background: #476a65;
+}
+
+.calm-swatches i:nth-child(2) {
+  background: #d4a66d;
+}
+
+.calm-swatches i:nth-child(3) {
+  background: #dce7e2;
+}
+
+.creative-swatches i:nth-child(1) {
+  background: #55278a;
+}
+
+.creative-swatches i:nth-child(2) {
+  background: #ffb84d;
+}
+
+.creative-swatches i:nth-child(3) {
+  background: #eadcf7;
+}
+
+.palette-status {
+  color: var(--ink-soft);
+  font-size: .76rem;
+  margin: 18px 0;
+}
+
+.brand-match-card {
+  background: var(--brand-dark);
+  border-radius: 16px;
+  color: var(--white);
+  padding: 20px;
+}
+
+.brand-match-card strong {
+  font-size: 1.05rem;
+}
+
+.brand-match-card p {
+  color: rgba(255,255,255,.78);
+  font-size: .84rem;
+  margin: 7px 0 14px;
+}
+
+.brand-match-card a {
+  border-bottom: 1px solid currentColor;
+  color: var(--white);
+  font-size: .85rem;
+  font-weight: 900;
+}
+
+body.drawer-open {
+  overflow: hidden;
+}

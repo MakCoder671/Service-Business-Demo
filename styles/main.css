@@ -1,0 +1,16 @@
+/* This file only connects the smaller CSS files. */
+@import "variables.css";
+@import "base.css";
+@import "layout.css";
+@import "components.css";
+@import "sections/header.css";
+@import "sections/palette-picker.css";
+@import "sections/mobile-preview.css";
+@import "sections/hero.css";
+@import "sections/services.css";
+@import "sections/gallery.css";
+@import "sections/about.css";
+@import "sections/testimonials.css";
+@import "sections/contact.css";
+@import "sections/footer.css";
+@import "mobile.css";

@@ -1,0 +1,85 @@
+/* Reviews, service area callout, and FAQ styles share this file. */
+.testimonial-grid {
+  display: grid;
+  gap: 22px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.testimonial-card {
+  background: rgba(255,255,255,.08);
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: var(--radius);
+  margin: 0;
+  padding: 30px;
+}
+
+.stars {
+  color: #f1c871;
+  letter-spacing: .12em;
+}
+
+.testimonial-card blockquote {
+  font-size: 1.05rem;
+  margin: 22px 0 30px;
+}
+
+.testimonial-card figcaption {
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-card figcaption span {
+  color: #cbd8d2;
+  font-size: .85rem;
+}
+
+.service-area {
+  background: var(--accent);
+  padding: 62px 0;
+}
+
+.service-area-inner {
+  align-items: center;
+  display: flex;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.service-area-inner > div {
+  max-width: 750px;
+}
+
+.service-area h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  margin-bottom: 12px;
+}
+
+.service-area p:last-child {
+  margin-bottom: 0;
+}
+
+.service-area .eyebrow {
+  color: var(--ink);
+}
+
+.faq-list details {
+  border-top: 1px solid var(--line);
+  padding: 22px 0;
+}
+
+.faq-list details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-list summary {
+  cursor: pointer;
+  font-size: 1.08rem;
+  font-weight: 800;
+  padding-right: 30px;
+}
+
+.faq-list details p {
+  color: var(--ink-soft);
+  margin: 14px 0 0;
+  max-width: 720px;
+}

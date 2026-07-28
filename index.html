@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Basic page setup, shared styles, and the small interactive scripts. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Replace this sentence with a short description of your company and main service.">
+    <title>Name of Your Company</title>
+    <link rel="icon" href="public/favicon.svg">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/mobile-menu.js" defer></script>
+    <script src="scripts/customization-panel.js" defer></script>
+    <script src="scripts/color-picker.js" defer></script>
+    <script src="scripts/design-options.js" defer></script>
+    <script src="scripts/mobile-preview.js" defer></script>
+    <script src="scripts/current-year.js" defer></script>
+  </head>
+
+  <body id="top">
+    <!-- Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Name of Your Company home">
+          <span class="brand-mark" aria-hidden="true">Y</span>
+          <span>Name of Your Company</span>
+        </a>
+
+        <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation">
+          Menu
+        </button>
+
+        <nav class="desktop-nav" id="main-navigation" aria-label="Main navigation">
+          <a href="#services">Services</a>
+          <a href="#work">Our Work</a>
+          <a href="#about">About</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <a class="button button-small header-button" href="#contact">Your main action</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Your service type · Your city or service area</p>
+            <h1>Write the main result your service gives customers.</h1>
+            <p class="hero-description">Use one or two sentences to explain what your company does, who you help, and why someone should choose you.</p>
+            <div class="button-row">
+              <a class="button" href="#contact">Your main action</a>
+              <a class="text-link" href="#services">See your services <span aria-hidden="true">→</span></a>
+            </div>
+            <p class="hero-note">Add three trust points here · Licensed &amp; insured · Free estimates</p>
+          </div>
+
+          <div class="hero-visual" role="img" aria-label="Main business image placeholder">
+            <span>Place your strongest business or service photo here</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trust bar -->
+      <section class="trust-bar" aria-label="Business highlights">
+        <div class="container trust-grid">
+          <p><strong>Your rating</strong><span>Example: 5-star reviews</span></p>
+          <p><strong>Your number</strong><span>Example: customers served</span></p>
+          <p><strong>Your benefit</strong><span>Example: free estimates</span></p>
+          <p><strong>Your schedule</strong><span>Example: open six days</span></p>
+        </div>
+      </section>
+
+      <!-- Services -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Services</p>
+            <h2>Explain what customers can hire you to do.</h2>
+            <p class="section-description">Add a short sentence about your services, pricing, process, or what customers can expect.</p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card">
+              <h3>Name of Service One</h3>
+              <p class="service-price">Price or “Custom quote”</p>
+              <p>Describe who this service is for and the main result it provides.</p>
+              <ul>
+                <li>What is included</li>
+                <li>Another included feature</li>
+                <li>One more customer benefit</li>
+              </ul>
+              <a class="text-link" href="#contact">Choose this service <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="service-card featured">
+              <span class="card-badge">Most popular</span>
+              <h3>Name of Service Two</h3>
+              <p class="service-price">Price or starting price</p>
+              <p>Use this card for your most popular service or package.</p>
+              <ul>
+                <li>What is included</li>
+                <li>Another included feature</li>
+                <li>One more customer benefit</li>
+              </ul>
+              <a class="text-link" href="#contact">Choose this service <span aria-hidden="true">→</span></a>
+            </article>
+
+            <article class="service-card">
+              <h3>Name of Service Three</h3>
+              <p class="service-price">Price or “Contact us”</p>
+              <p>Add a third service, specialty option, or custom package here.</p>
+              <ul>
+                <li>What is included</li>
+                <li>Another included feature</li>
+                <li>One more customer benefit</li>
+              </ul>
+              <a class="text-link" href="#contact">Choose this service <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="section section-tint" id="work">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Your work</p>
+            <h2>Show customers what your company can do.</h2>
+            <p class="section-description">Add finished projects, before-and-after photos, products, or examples of your service here.</p>
+          </div>
+
+          <div class="gallery-grid">
+            <figure class="gallery-item gallery-item-1">
+              <div class="image-placeholder"><span>Place your strongest project photo here</span></div>
+              <figcaption>Name or short description of this project</figcaption>
+            </figure>
+            <figure class="gallery-item gallery-item-2">
+              <div class="image-placeholder"><span>Place another work photo here</span></div>
+              <figcaption>Name or short description of this project</figcaption>
+            </figure>
+            <figure class="gallery-item gallery-item-3">
+              <div class="image-placeholder"><span>Place another work photo here</span></div>
+              <figcaption>Name or short description of this project</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <div class="container about-grid">
+          <div class="about-visual"><span>Place an owner, team, or behind-the-scenes photo here</span></div>
+          <div>
+            <div class="section-heading">
+              <p class="eyebrow">About your company</p>
+              <h2>Your “About Us” headline goes here.</h2>
+            </div>
+            <p>Write a short introduction to your business here. You can explain why you started, who you serve, what matters to your team, or what makes your company different.</p>
+            <div class="benefit-list">
+              <div><strong>Your value</strong><span>Explain one reason customers choose you.</span></div>
+              <div><strong>Your promise</strong><span>Explain what customers can expect from you.</span></div>
+              <div><strong>Your strength</strong><span>Share one thing your company does especially well.</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section class="section section-dark" id="reviews">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Customer reviews</p>
+            <h2>Place a strong customer-trust headline here.</h2>
+          </div>
+          <div class="testimonial-grid">
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>“Place a real customer review here. Choose one that explains the problem you solved or the result they received.”</blockquote>
+              <figcaption><strong>Customer Name</strong><span>Service they purchased</span></figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>“Add another customer review here. A specific and believable review works better than a general compliment.”</blockquote>
+              <figcaption><strong>Customer Name</strong><span>Service they purchased</span></figcaption>
+            </figure>
+            <figure class="testimonial-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>“Use this space for one more review about your service, communication, quality, speed, or professionalism.”</blockquote>
+              <figcaption><strong>Customer Name</strong><span>Service they purchased</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Service area -->
+      <section class="service-area">
+        <div class="container service-area-inner">
+          <div>
+            <p class="eyebrow">Service area</p>
+            <h2>Write where your company works or who you serve.</h2>
+            <p>List your city, surrounding areas, delivery locations, online availability, or the type of customers you serve.</p>
+          </div>
+          <a class="button button-secondary" href="#contact">Ask about your area</a>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section class="section" id="faq">
+        <div class="container narrow-container">
+          <div class="section-heading">
+            <p class="eyebrow">Frequently asked questions</p>
+            <h2>Answer common questions before customers need to ask.</h2>
+          </div>
+          <div class="faq-list">
+            <details>
+              <summary>Place a common customer question here.</summary>
+              <p>Write a clear, direct answer. Questions about pricing, timing, preparation, or your process are useful here.</p>
+            </details>
+            <details>
+              <summary>How long does your service usually take?</summary>
+              <p>Explain the normal timeline and mention anything that could make it shorter or longer.</p>
+            </details>
+            <details>
+              <summary>What should customers do before an appointment?</summary>
+              <p>List any preparation, information, access, or materials the customer needs to provide.</p>
+            </details>
+            <details>
+              <summary>Add one more question specific to your business.</summary>
+              <p>You can answer a question about guarantees, cancellations, service areas, payment, or custom requests.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact form -->
+      <section class="section contact-section" id="contact">
+        <div class="container contact-grid">
+          <div>
+            <div class="section-heading">
+              <p class="eyebrow">Contact or estimate</p>
+              <h2>Tell customers what to do next.</h2>
+              <p class="section-description">Explain what information they should send and when they can expect a response from your company.</p>
+            </div>
+            <div class="contact-details">
+              <p><span>Call or text</span><a href="#contact">Your phone number</a></p>
+              <p><span>Email</span><a href="#contact">Your email address</a></p>
+              <p><span>Hours</span><strong>Your business days and hours</strong></p>
+            </div>
+          </div>
+
+          <!-- Replace YOUR-EMAIL-ADDRESS before publishing. -->
+          <form class="estimate-form" action="https://formsubmit.co/YOUR-EMAIL-ADDRESS" method="POST">
+            <input type="hidden" name="_subject" value="New website inquiry">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://YOUR-DOMAIN.com/thanks.html">
+            <label class="honeypot-field" aria-hidden="true">Leave this field empty<input name="_honey" tabindex="-1" autocomplete="off"></label>
+            <div class="form-row">
+              <label>Full name<input name="name" autocomplete="name" required></label>
+              <label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label>
+            </div>
+            <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+            <div class="form-row">
+              <label>Type of service or project
+                <select name="project-type" required>
+                  <option value="">Select one</option>
+                  <option>Option one</option><option>Option two</option><option>Option three</option><option>Other</option>
+                </select>
+              </label>
+              <label>Interested in
+                <select name="service" required>
+                  <option value="">Select a service</option>
+                  <option>Service one</option><option>Service two</option><option>Service three</option><option>Not sure yet</option>
+                </select>
+              </label>
+            </div>
+            <label>How can we help?<textarea name="message" rows="5" placeholder="Ask customers to describe what they need, their preferred date, budget, or other useful details."></textarea></label>
+            <button class="button" type="submit">Your form button</button>
+            <p class="form-note">Before publishing: replace the email address in the form action and replace YOUR-DOMAIN in the hidden success-page address.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">Y</span><span>Name of Your Company</span></a>
+          <p>Place a short company description or tagline in the footer.</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <div class="footer-links">
+            <a href="#services">Services</a><a href="#work">Our Work</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a>
+          </div>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <div class="footer-links">
+            <a href="#contact">Your phone number</a>
+            <a href="#contact">Your email address</a>
+            <span>Your business days and hours</span>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="current-year"></span> Name of Your Company</span>
+        <span>Website template by Håtsa Web</span>
+      </div>
+    </footer>
+
+    <!-- Mobile contact buttons -->
+    <div class="mobile-cta" aria-label="Quick contact">
+      <a class="button button-secondary" href="#contact">Your call action</a>
+      <a class="button" href="#contact">Your main action</a>
+    </div>
+
+    <!-- Remove this complete customization preview block before delivering the final client website. -->
+    <button class="color-preview-button" id="color-preview-button" type="button" aria-expanded="false" aria-controls="color-drawer">
+      <span aria-hidden="true">●</span> Customize preview
+    </button>
+
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+
+    <aside class="color-drawer" id="color-drawer" aria-labelledby="palette-title" aria-hidden="true" inert>
+      <div class="drawer-header">
+        <div>
+          <p class="eyebrow">Free customization</p>
+          <h2 id="palette-title">Make this template yours</h2>
+        </div>
+        <button class="drawer-close" id="drawer-close" type="button" aria-label="Close customization panel">×</button>
+      </div>
+
+      <p class="drawer-intro">Choose a complete visual style, then pair it with a color mood. Your selections work together.</p>
+
+      <div class="preview-mode-controls" aria-label="Website preview size">
+        <button class="preview-mode-button" id="desktop-preview-button" type="button">Preview Desktop</button>
+        <button class="preview-mode-button" id="mobile-preview-button" type="button">Preview Mobile</button>
+      </div>
+
+      <div class="drawer-tabs" role="tablist" aria-label="Customization options">
+        <button class="drawer-tab active" id="styles-tab" type="button" role="tab" aria-selected="true" aria-controls="styles-panel">Styles</button>
+        <button class="drawer-tab" id="colors-tab" type="button" role="tab" aria-selected="false" aria-controls="colors-panel">Colors</button>
+      </div>
+
+      <div class="tab-panel" id="styles-panel" role="tabpanel" aria-labelledby="styles-tab">
+        <p class="panel-intro">Mix the choices below. For example, pair a bold heading with classic body text and framed images.</p>
+
+        <div class="design-controls">
+          <label class="design-control" for="heading-style">
+            <span><strong>Heading style</strong><small>Changes the large titles and main text.</small></span>
+            <select id="heading-style">
+              <option value="modern">Modern</option>
+              <option value="friendly">Friendly</option>
+              <option value="elegant">Elegant</option>
+              <option value="bold">Bold</option>
+              <option value="minimal">Minimal</option>
+              <option value="classic">Classic</option>
+            </select>
+          </label>
+
+          <label class="design-control" for="body-style">
+            <span><strong>Body text style</strong><small>Changes paragraphs, labels, and smaller text.</small></span>
+            <select id="body-style">
+              <option value="modern">Modern</option>
+              <option value="friendly">Friendly</option>
+              <option value="elegant">Elegant</option>
+              <option value="strong">Strong</option>
+              <option value="minimal">Minimal</option>
+              <option value="classic">Classic</option>
+            </select>
+          </label>
+
+          <label class="design-control" for="image-style">
+            <span><strong>Image decoration</strong><small>Changes the shape and framing of photos.</small></span>
+            <select id="image-style">
+              <option value="soft">Soft Rounded</option>
+              <option value="arch">Tall Arch</option>
+              <option value="framed">Gallery Frame</option>
+              <option value="sharp">Clean Sharp</option>
+            </select>
+          </label>
+
+          <label class="design-control" for="navigation-style">
+            <span><strong>Navigation style</strong><small>Changes the desktop menu treatment.</small></span>
+            <select id="navigation-style">
+              <option value="clean">Clean</option>
+              <option value="pill">Rounded Pill</option>
+              <option value="boxed">Individual Boxes</option>
+              <option value="underline">Editorial Underline</option>
+            </select>
+          </label>
+
+          <label class="design-control" for="mobile-style">
+            <span><strong>Mobile presentation</strong><small>Changes the phone menu and contact buttons.</small></span>
+            <select id="mobile-style">
+              <option value="standard">Standard</option>
+              <option value="floating">Floating</option>
+              <option value="contrast">Bold Contrast</option>
+              <option value="minimal">Minimal</option>
+            </select>
+          </label>
+        </div>
+
+        <p class="style-status" id="design-status" aria-live="polite">Your design choices update the preview immediately.</p>
+      </div>
+
+      <div class="tab-panel" id="colors-panel" role="tabpanel" aria-labelledby="colors-tab" hidden>
+        <p class="panel-intro">Color moods change the complete palette while keeping text and buttons readable.</p>
+
+        <div class="palette-options" aria-label="Website color choices">
+          <button class="palette-button selected" type="button" data-palette="coastal" aria-pressed="true">
+            <span class="palette-swatches coastal-swatches" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Coastal</span>
+            <small>Clear, dependable, relaxed</small>
+          </button>
+          <button class="palette-button" type="button" data-palette="earthy" aria-pressed="false">
+            <span class="palette-swatches earthy-swatches" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Earthy</span>
+            <small>Natural, warm, grounded</small>
+          </button>
+          <button class="palette-button" type="button" data-palette="energetic" aria-pressed="false">
+            <span class="palette-swatches energetic-swatches" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Energetic</span>
+            <small>Bold, active, confident</small>
+          </button>
+          <button class="palette-button" type="button" data-palette="elegant" aria-pressed="false">
+            <span class="palette-swatches elegant-swatches" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Elegant</span>
+            <small>Polished, timeless, premium</small>
+          </button>
+          <button class="palette-button" type="button" data-palette="calm" aria-pressed="false">
+            <span class="palette-swatches calm-swatches" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Calm</span>
+            <small>Soft, balanced, reassuring</small>
+          </button>
+          <button class="palette-button" type="button" data-palette="creative" aria-pressed="false">
+            <span class="palette-swatches creative-swatches" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Creative</span>
+            <small>Expressive, playful, modern</small>
+          </button>
+        </div>
+
+        <p class="palette-status" id="palette-status" aria-live="polite">Coastal is currently selected.</p>
+
+        <div class="brand-match-card">
+          <strong>Match My Branding</strong>
+          <p>Send Håtsa Web your logo or main brand color. We will build and apply a readable palette around it at no additional cost.</p>
+          <a href="#contact" id="brand-match-link">Choose custom branding</a>
+        </div>
+      </div>
+    </aside>
+
+    <div class="mobile-preview-modal" id="mobile-preview-modal" role="dialog" aria-modal="true" aria-labelledby="mobile-preview-title" hidden>
+      <div class="mobile-preview-backdrop" id="mobile-preview-backdrop"></div>
+      <div class="mobile-preview-window">
+        <div class="mobile-preview-toolbar">
+          <div>
+            <p class="eyebrow">Responsive preview</p>
+            <h2 id="mobile-preview-title">Mobile view</h2>
+          </div>
+
+          <div class="phone-size-options" aria-label="Phone preview size">
+            <button type="button" data-phone-width="375">Small</button>
+            <button class="selected" type="button" data-phone-width="390">Standard</button>
+            <button type="button" data-phone-width="430">Large</button>
+          </div>
+
+          <button class="mobile-preview-close" id="mobile-preview-close" type="button" aria-label="Close mobile preview">×</button>
+        </div>
+
+        <div class="phone-frame" id="phone-frame">
+          <div class="phone-status" aria-hidden="true">
+            <span>9:41</span>
+            <span class="phone-island"></span>
+            <span>● ◒</span>
+          </div>
+          <iframe id="mobile-preview-frame" title="Live mobile website preview"></iframe>
+          <div class="phone-home-indicator" aria-hidden="true"></div>
+        </div>
+
+        <div class="desktop-frame" id="desktop-frame" hidden>
+          <div class="desktop-browser-bar" aria-hidden="true">
+            <span class="browser-dots">● ● ●</span>
+            <span class="browser-address">yourcompany.com</span>
+          </div>
+          <div class="desktop-preview-canvas" id="desktop-preview-canvas">
+            <iframe id="desktop-preview-frame" title="Live desktop website preview"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

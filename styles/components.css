@@ -1,0 +1,67 @@
+/* Reusable buttons, links, and image placeholders live here. */
+.button {
+  align-items: center;
+  background: var(--accent);
+  border: 0;
+  border-radius: var(--button-radius);
+  color: var(--ink);
+  cursor: pointer;
+  display: inline-flex;
+  font-weight: 800;
+  justify-content: center;
+  min-height: 52px;
+  padding: 12px 24px;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.button:hover {
+  background: #f0bc5b;
+  transform: translateY(-2px);
+}
+
+.button-small {
+  min-height: 44px;
+  padding: 9px 19px;
+}
+
+.button-secondary {
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+
+.button-row {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.text-link {
+  border-bottom: 1px solid currentColor;
+  font-weight: 800;
+  padding-bottom: 3px;
+}
+
+.text-link span {
+  margin-left: 5px;
+}
+
+.image-placeholder, .about-visual, .hero-visual {
+  align-items: center;
+  background: linear-gradient(140deg, var(--brand-light), var(--image-gradient));
+  border-color: var(--image-border-color);
+  border-style: solid;
+  border-width: var(--image-border-width);
+  color: var(--brand-dark);
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+.image-placeholder span, .about-visual span, .hero-visual span {
+  background: rgba(255,255,255,.82);
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 800;
+  padding: 9px 14px;
+}

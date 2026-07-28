@@ -1,0 +1,75 @@
+/* Main hero area plus the quick trust points right below it. */
+.hero {
+  background: var(--cream);
+  overflow: hidden;
+  padding: 72px 0 82px;
+}
+
+.hero-grid {
+  align-items: center;
+  display: grid;
+  gap: 62px;
+  grid-template-columns: 1.05fr .95fr;
+}
+
+.hero-copy {
+  max-width: 690px;
+}
+
+.hero-copy h1 {
+  margin-bottom: 24px;
+}
+
+.hero-description {
+  color: var(--ink-soft);
+  font-size: 1.2rem;
+  max-width: 590px;
+}
+
+.hero-note {
+  color: var(--ink-soft);
+  font-size: .86rem;
+  margin: 28px 0 0;
+}
+
+.hero-visual {
+  aspect-ratio: 4 / 5;
+  border-radius: var(--hero-image-radius);
+  box-shadow: var(--shadow);
+  min-height: 530px;
+}
+
+.trust-bar {
+  border-bottom: 1px solid var(--line);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding-block: 30px;
+}
+
+.trust-grid p {
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding-left: 28px;
+}
+
+.trust-grid p:first-child {
+  padding-left: 0;
+}
+
+.trust-grid p:last-child {
+  border: 0;
+}
+
+.trust-grid strong {
+  font-size: 1.35rem;
+}
+
+.trust-grid span {
+  color: var(--ink-soft);
+  font-size: .82rem;
+}

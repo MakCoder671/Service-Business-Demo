@@ -1,0 +1,108 @@
+/* Contact details, estimate form, and the thank-you page card. */
+.contact-section {
+  background: var(--cream);
+}
+
+.contact-grid {
+  align-items: start;
+  display: grid;
+  gap: 80px;
+  grid-template-columns: .85fr 1.15fr;
+}
+
+.contact-details {
+  border-top: 1px solid var(--line);
+}
+
+.contact-details p {
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 15px 0;
+}
+
+.contact-details span {
+  color: var(--ink-soft);
+  font-size: .8rem;
+}
+
+.estimate-form {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 18px;
+  padding: 38px;
+}
+
+.form-row {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.estimate-form label {
+  display: grid;
+  font-size: .86rem;
+  font-weight: 800;
+  gap: 7px;
+}
+
+.estimate-form input, .estimate-form select, .estimate-form textarea {
+  background: var(--white);
+  border: 1px solid #bbc5bf;
+  border-radius: var(--radius-small);
+  color: var(--ink);
+  padding: 12px 14px;
+  width: 100%;
+}
+
+.estimate-form textarea {
+  resize: vertical;
+}
+
+.estimate-form .button {
+  justify-self: start;
+}
+
+.form-note {
+  color: var(--ink-soft);
+  font-size: .75rem;
+  margin: 0;
+}
+
+.honeypot-field {
+  left: -10000px;
+  position: absolute;
+  top: auto;
+}
+
+.success-page {
+  align-items: center;
+  background: var(--cream);
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.success-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 660px;
+  padding: clamp(32px, 7vw, 70px);
+  text-align: center;
+}
+
+.success-card h1 {
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+}
+
+.success-card > p:not(.eyebrow) {
+  color: var(--ink-soft);
+  margin: 0 auto 28px;
+  max-width: 500px;
+}

@@ -1,0 +1,184 @@
+/* Start here when changing the main look of the website. */
+:root {
+  --ink: #14213d;
+  --ink-soft: #536177;
+  --cream: #f5f7fb;
+  --white: #ffffff;
+  --accent: #e5a93d;
+  --accent-dark: #956000;
+  --brand-dark: #183b66;
+  --brand-light: #dce8f5;
+  --image-gradient: #abc5df;
+  --line: #d8dee8;
+  --shadow: 0 18px 50px rgba(20, 33, 61, 0.11);
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-heading: Arial, Helvetica, sans-serif;
+  --body-weight: 400;
+  --heading-weight: 800;
+  --heading-spacing: -0.035em;
+  --heading-transform: none;
+  --heading-line-height: 1.1;
+  --button-radius: 999px;
+  --hero-image-radius: 160px 20px 20px 20px;
+  --about-image-radius: 20px 120px 20px 20px;
+  --gallery-image-radius: 20px;
+  --image-border-width: 0;
+  --image-border-color: transparent;
+  --radius-small: 10px;
+  --radius: 20px;
+  --page-width: 1180px;
+}
+
+/* Heading choices */
+html[data-heading="friendly"] {
+  --font-heading: "Trebuchet MS", Arial, sans-serif;
+  --heading-weight: 800;
+  --heading-spacing: -0.025em;
+  --heading-transform: none;
+  --heading-line-height: 1.1;
+}
+
+html[data-heading="elegant"] {
+  --font-heading: Georgia, "Times New Roman", serif;
+  --heading-weight: 600;
+  --heading-spacing: -0.02em;
+  --heading-transform: none;
+  --heading-line-height: 1.08;
+}
+
+html[data-heading="bold"] {
+  --font-heading: "Arial Black", Impact, sans-serif;
+  --heading-weight: 900;
+  --heading-spacing: 0.005em;
+  --heading-transform: uppercase;
+  --heading-line-height: 0.98;
+}
+
+html[data-heading="minimal"] {
+  --font-heading: "Helvetica Neue", Arial, sans-serif;
+  --heading-weight: 600;
+  --heading-spacing: -0.045em;
+  --heading-transform: none;
+  --heading-line-height: 1.05;
+}
+
+html[data-heading="classic"] {
+  --font-heading: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --heading-weight: 600;
+  --heading-spacing: -0.018em;
+  --heading-transform: none;
+  --heading-line-height: 1.12;
+}
+
+/* Body text choices */
+html[data-body="friendly"] {
+  --font-body: "Trebuchet MS", Arial, sans-serif;
+  --body-weight: 400;
+}
+
+html[data-body="elegant"] {
+  --font-body: "Helvetica Neue", Arial, sans-serif;
+  --body-weight: 300;
+}
+
+html[data-body="strong"] {
+  --font-body: Arial, Helvetica, sans-serif;
+  --body-weight: 600;
+}
+
+html[data-body="minimal"] {
+  --font-body: "Helvetica Neue", Arial, sans-serif;
+  --body-weight: 400;
+}
+
+html[data-body="classic"] {
+  --font-body: Georgia, "Times New Roman", serif;
+  --body-weight: 400;
+}
+
+/* Image shape choices */
+html[data-image="arch"] {
+  --hero-image-radius: 999px 999px 24px 24px;
+  --about-image-radius: 999px 999px 24px 24px;
+  --gallery-image-radius: 999px 999px 18px 18px;
+}
+
+html[data-image="framed"] {
+  --hero-image-radius: 4px;
+  --about-image-radius: 4px;
+  --gallery-image-radius: 4px;
+  --image-border-width: 10px;
+  --image-border-color: var(--white);
+}
+
+html[data-image="sharp"] {
+  --hero-image-radius: 0;
+  --about-image-radius: 0;
+  --gallery-image-radius: 0;
+}
+
+/* Color palette choices (coastal uses the default values above). */
+html[data-theme="earthy"] {
+  --ink: #29261e;
+  --ink-soft: #625e4f;
+  --cream: #f6f1e5;
+  --accent: #d28255;
+  --accent-dark: #9b4f2c;
+  --brand-dark: #3f5544;
+  --brand-light: #dce4d5;
+  --image-gradient: #b7c3a7;
+  --line: #dcd5c6;
+  --shadow: 0 18px 50px rgba(41, 38, 30, 0.12);
+}
+
+html[data-theme="energetic"] {
+  --ink: #211719;
+  --ink-soft: #65565a;
+  --cream: #fff5f4;
+  --accent: #ee463f;
+  --accent-dark: #b52127;
+  --brand-dark: #611d24;
+  --brand-light: #f4d8d9;
+  --image-gradient: #e8a5a2;
+  --line: #ead4d5;
+  --shadow: 0 18px 50px rgba(97, 29, 36, 0.12);
+}
+
+html[data-theme="elegant"] {
+  --ink: #171717;
+  --ink-soft: #5f5a50;
+  --cream: #f7f4eb;
+  --accent: #d8ad4a;
+  --accent-dark: #8a671a;
+  --brand-dark: #202020;
+  --brand-light: #e5dfcf;
+  --image-gradient: #bdb292;
+  --line: #ddd7c8;
+  --shadow: 0 18px 50px rgba(23, 23, 23, 0.13);
+}
+
+html[data-theme="calm"] {
+  --ink: #263534;
+  --ink-soft: #5d6c69;
+  --cream: #f2f5f1;
+  --accent: #d4a66d;
+  --accent-dark: #8c5e2e;
+  --brand-dark: #476a65;
+  --brand-light: #dce7e2;
+  --image-gradient: #b7ccc6;
+  --line: #d5dedb;
+  --shadow: 0 18px 50px rgba(38, 53, 52, 0.11);
+}
+
+html[data-theme="creative"] {
+  --ink: #24163d;
+  --ink-soft: #625575;
+  --cream: #f8f5ff;
+  --accent: #ffb84d;
+  --accent-dark: #a96600;
+  --brand-dark: #55278a;
+  --brand-light: #eadcf7;
+  --image-gradient: #c7a6e4;
+  --line: #dfd6e9;
+  --shadow: 0 18px 50px rgba(85, 39, 138, 0.12);
+}

@@ -1,0 +1,266 @@
+/* Phone and desktop preview modal, frames, and toolbar controls. */
+.preview-mode-controls {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--button-radius);
+  display: grid;
+  gap: 4px;
+  grid-template-columns: 1fr 1fr;
+  margin-bottom: 16px;
+  padding: 4px;
+}
+
+.preview-mode-button {
+  background: transparent;
+  border: 0;
+  border-radius: var(--button-radius);
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-weight: 900;
+  padding: 10px;
+}
+
+.preview-mode-button.active {
+  background: var(--brand-light);
+  color: var(--brand-dark);
+}
+
+.mobile-preview-modal {
+  inset: 0;
+  position: fixed;
+  z-index: 60;
+}
+
+.mobile-preview-backdrop {
+  background: radial-gradient(circle at 50% 20%, rgba(255,255,255,.16), transparent 36%), linear-gradient(145deg, #0c1512, #18221f);
+  inset: 0;
+  position: absolute;
+}
+
+.mobile-preview-window {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: auto;
+  padding: 20px 24px 28px;
+  position: relative;
+}
+
+.mobile-preview-toolbar {
+  align-items: center;
+  backdrop-filter: blur(18px);
+  background: rgba(255,255,255,.94);
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 18px;
+  box-shadow: 0 18px 50px rgba(0,0,0,.2);
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr auto auto;
+  margin-bottom: 18px;
+  max-width: 760px;
+  padding: 12px 14px 12px 18px;
+  width: 100%;
+}
+
+.mobile-preview-toolbar .eyebrow {
+  margin-bottom: 2px;
+}
+
+.mobile-preview-toolbar h2 {
+  font-size: 1.28rem;
+  margin: 0;
+}
+
+.phone-size-options {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  display: flex;
+  gap: 3px;
+  padding: 4px;
+}
+
+.phone-size-options button {
+  background: transparent;
+  border: 0;
+  border-radius: 999px;
+  color: var(--ink-soft);
+  cursor: pointer;
+  font-size: .72rem;
+  font-weight: 900;
+  padding: 8px 11px;
+}
+
+.phone-size-options button.selected {
+  background: var(--brand-dark);
+  color: var(--white);
+}
+
+.mobile-preview-close {
+  align-items: center;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--ink);
+  cursor: pointer;
+  display: flex;
+  font-size: 1.5rem;
+  height: 40px;
+  justify-content: center;
+  width: 40px;
+}
+
+.phone-frame {
+  --phone-width: 390px;
+  background: #090a0a;
+  border: 3px solid #333836;
+  border-radius: 48px;
+  box-shadow: 0 40px 100px rgba(0,0,0,.55), inset 0 0 0 2px #090a0a;
+  flex: 0 0 auto;
+  height: min(780px, calc(100vh - 125px));
+  overflow: hidden;
+  padding: 40px 8px 20px;
+  position: relative;
+  transition: width 180ms ease;
+  width: calc(var(--phone-width) + 22px);
+}
+
+.phone-status {
+  align-items: center;
+  color: #f5f5f5;
+  display: grid;
+  font: 700 10px/1 Arial, sans-serif;
+  grid-template-columns: 1fr auto 1fr;
+  inset: 0 18px auto;
+  justify-items: start;
+  padding-top: 15px;
+  position: absolute;
+}
+
+.phone-status > span:last-child {
+  justify-self: end;
+  letter-spacing: 2px;
+}
+
+.phone-island {
+  background: #000;
+  border: 1px solid #202020;
+  border-radius: 999px;
+  height: 18px;
+  width: 74px;
+}
+
+.phone-frame iframe {
+  background: var(--white);
+  border: 0;
+  border-radius: 12px 12px 31px 31px;
+  height: 100%;
+  width: 100%;
+}
+
+.phone-home-indicator {
+  background: #f0f0f0;
+  border-radius: 999px;
+  bottom: 7px;
+  height: 4px;
+  left: 50%;
+  opacity: .85;
+  position: absolute;
+  transform: translateX(-50%);
+  width: 105px;
+}
+
+.desktop-frame {
+  background: #151817;
+  border: 3px solid #333836;
+  border-radius: 18px;
+  box-shadow: 0 40px 100px rgba(0,0,0,.55);
+  overflow: hidden;
+}
+
+.desktop-browser-bar {
+  align-items: center;
+  background: #202422;
+  color: #aeb7b2;
+  display: grid;
+  font: 700 10px/1 Arial, sans-serif;
+  grid-template-columns: 90px 1fr 90px;
+  height: 38px;
+  padding: 0 12px;
+}
+
+.browser-dots {
+  color: #d26c64;
+  letter-spacing: 5px;
+}
+
+.browser-address {
+  background: #303633;
+  border-radius: 999px;
+  justify-self: center;
+  padding: 7px 20px;
+  text-align: center;
+  width: min(430px, 55vw);
+}
+
+.desktop-preview-canvas {
+  overflow: hidden;
+  position: relative;
+}
+
+.desktop-preview-canvas iframe {
+  background: var(--white);
+  border: 0;
+  height: 720px;
+  left: 0;
+  position: absolute;
+  top: 0;
+  transform-origin: top left;
+  width: 1180px;
+}
+
+.desktop-view-active .phone-size-options {
+  display: none;
+}
+
+body.mobile-modal-open {
+  overflow: hidden;
+}
+
+.preview-inside-frame .color-preview-button, .preview-inside-frame .drawer-overlay, .preview-inside-frame .color-drawer, .preview-inside-frame .mobile-preview-modal {
+  display: none !important;
+}
+
+/* Keep the preview controls usable on a real phone too. */
+@media (max-width: 700px) {
+  .mobile-preview-window {
+    padding: 10px;
+  }
+
+  .mobile-preview-toolbar {
+    gap: 10px;
+    grid-template-columns: 1fr auto;
+    margin-bottom: 10px;
+  }
+
+  .phone-size-options {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    justify-content: center;
+  }
+
+  .phone-frame {
+    height: calc(100vh - 130px);
+    max-width: calc(100vw - 20px);
+  }
+
+  .desktop-browser-bar {
+    grid-template-columns: 52px 1fr 52px;
+  }
+
+  .browser-address {
+    padding-inline: 10px;
+    width: 70%;
+  }
+}

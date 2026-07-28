@@ -1,0 +1,9 @@
+# macOS system file
+.DS_Store
+
+# Local editor settings
+.vscode/
+
+# Local environment files
+.env
+.env.local

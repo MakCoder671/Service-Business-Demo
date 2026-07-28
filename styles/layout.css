@@ -1,0 +1,53 @@
+/* Shared page widths, section spacing, and heading helpers live here. */
+.container {
+  width: min(calc(100% - 40px), var(--page-width));
+  margin-inline: auto;
+}
+
+.narrow-container {
+  width: min(calc(100% - 40px), 850px);
+}
+
+.section {
+  padding: 110px 0;
+}
+
+.section-tint {
+  background: var(--cream);
+}
+
+.section-dark {
+  background: var(--brand-dark);
+  color: var(--white);
+}
+
+.section-heading {
+  max-width: 720px;
+  margin-bottom: 48px;
+}
+
+.section-heading h2 {
+  margin-bottom: 18px;
+}
+
+.section-description {
+  color: var(--ink-soft);
+  font-size: 1.1rem;
+}
+
+.section-dark .section-description {
+  color: #cbd8d2;
+}
+
+.eyebrow {
+  color: var(--accent-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  margin-bottom: 14px;
+  text-transform: uppercase;
+}
+
+.section-dark .eyebrow {
+  color: #f1c871;
+}

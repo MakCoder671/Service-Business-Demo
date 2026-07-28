@@ -1,0 +1,81 @@
+/* Sticky header, brand, navigation, and its style choices. */
+.site-header {
+  background: rgba(255,255,255,.94);
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.header-inner {
+  align-items: center;
+  display: flex;
+  height: 78px;
+  justify-content: space-between;
+}
+
+.brand {
+  align-items: center;
+  display: inline-flex;
+  font-size: 1.1rem;
+  font-weight: 900;
+  gap: 10px;
+  letter-spacing: -.02em;
+}
+
+.brand-mark {
+  align-items: center;
+  background: var(--brand-dark);
+  border-radius: 50%;
+  color: var(--white);
+  display: inline-flex;
+  height: 38px;
+  justify-content: center;
+  width: 38px;
+}
+
+.desktop-nav {
+  display: flex;
+  gap: 28px;
+}
+
+.desktop-nav a {
+  color: var(--ink-soft);
+  font-size: .92rem;
+  font-weight: 700;
+}
+
+.desktop-nav a:hover {
+  color: var(--ink);
+}
+
+.menu-button {
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  display: none;
+  font-weight: 800;
+  padding: 8px 15px;
+}
+
+html[data-navigation="pill"] .desktop-nav {
+  background: var(--cream);
+  border-radius: 999px;
+  padding: 9px 18px;
+}
+
+html[data-navigation="boxed"] .desktop-nav {
+  gap: 8px;
+}
+
+html[data-navigation="boxed"] .desktop-nav a {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-small);
+  padding: 8px 12px;
+}
+
+html[data-navigation="underline"] .desktop-nav a {
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 5px;
+}

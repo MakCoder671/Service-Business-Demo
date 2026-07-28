@@ -1,0 +1,38 @@
+/* About photo, intro copy, and the short benefit list. */
+.about-grid {
+  align-items: center;
+  display: grid;
+  gap: 80px;
+  grid-template-columns: .9fr 1.1fr;
+}
+
+.about-visual {
+  aspect-ratio: 4 / 5;
+  border-radius: var(--about-image-radius);
+  min-height: 500px;
+}
+
+.about-grid .section-heading {
+  margin-bottom: 24px;
+}
+
+.about-grid > div > p {
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+}
+
+.benefit-list {
+  margin-top: 32px;
+}
+
+.benefit-list div {
+  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 120px 1fr;
+  padding: 18px 0;
+}
+
+.benefit-list span {
+  color: var(--ink-soft);
+}
